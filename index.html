@@ -222,7 +222,7 @@ footer .brand{justify-content:center;margin-bottom:14px;font-size:.95rem}
 
 /* ===== Product / subscription card (3D tilt) ===== */
 section.product{position:relative;z-index:2;width:100%;padding:30px 24px 90px;max-width:var(--wide-content);margin:0 auto;text-align:center;perspective:var(--persp)}
-.products-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:stretch}
+.products-grid{display:grid;grid-template-columns:minmax(0,560px);justify-content:center;gap:20px;align-items:stretch}
 @media (max-width:900px){.products-grid{grid-template-columns:1fr}.product-card.bundle{grid-column:auto;max-width:none}}
 @media (max-width:720px){.products-grid{grid-template-columns:1fr}.product-card.bundle{grid-column:auto;max-width:none}}
 
